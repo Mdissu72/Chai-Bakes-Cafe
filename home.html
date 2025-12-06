@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="home.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee & Bakes Cafe</title>
+</head>
+<body>
+
+<!--Home Section -->    
+<section id="home">
+    <h1>Coffee & Bakes Cafe</h1>
+</section>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#order">Menu</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- About Us Section -->
+ <section id="about" style="padding:40px; background-color: rgba(120, 120, 120, 0.539); color:whitesmoke;">
+    <h2 style="color:black;">About Us</h2>
+    <p>
+        Welcome to <strong>Coffee & Bakes Cafe</strong>!  
+        We are passionate about serving freshly brewed coffee, artisan teas, and homemade baked goods.  
+        Our cozy space is perfect for catching up with friends, working on your laptop, or just enjoying a quiet moment with a warm cup of coffee.  
+    </p>
+</section>
+
+<!-- Order Section -->
+<section id="order">
+    <h2>Order Online</h2>
+    <p>Select your favorite items from our categories:</p>
+
+<!-- Coffee Category -->
+ <details>
+    <summary>☕ Coffee</summary>
+    <ul>
+        <li><label><input type="checkbox" name="order" value="Espresso"> Espresso - $3</label></li>
+        <li><label><input type="checkbox" name="order" value="Cappuccino"> Cappuccino - $4</label></li>
+        <li><label><input type="checkbox" name="order" value="Latte"> Latte - $4.5</label></li>
+        <li><label><input type="checkbox" name="order" value="Mocha"> Mocha - $5</label></li>
+    </ul>
+</details>
+
+    <!-- Bakes Category -->
+    <details>
+        <summary>🍰 Bakes</summary>
+        <ul>
+            <li><label><input type="checkbox" name="order" value="Chocolate Cake"> Chocolate Cake - $6</label></li>
+            <li><label><input type="checkbox" name="order" value="Muffin"> Blueberry Muffin - $3</label></li>
+            <li><label><input type="checkbox" name="order" value="Croissant"> Croissant - $2.5</label></li>
+            <li><label><input type="checkbox" name="order" value="Cheesecake"> Cheesecake - $5</label></li>
+        </ul>
+    </details>
+
+    <!-- Tea Category -->
+    <details>
+        <summary>🍵 Tea</summary>
+        <ul>
+            <li><label><input type="checkbox" name="order" value="Green Tea"> Green Tea - $2.5</label></li>
+            <li><label><input type="checkbox" name="order" value="Masala Chai"> Masala Chai - $3</label></li>
+            <li><label><input type="checkbox" name="order" value="Earl Grey"> Earl Grey - $3.5</label></li>
+            <li><label><input type="checkbox" name="order" value="Herbal Tea"> Herbal Tea - $3</label></li>
+        </ul>
+    </details>
+
+    <button type="submit">Place Order</button>
+</section>
+
+
+<!-- Contact Us Section -->
+<section id="contact" style="padding:40px; background-color:rgba(243, 243, 249, 0.6); color:#000;">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Get in touch with us:</p>
+    <ul>
+        <li><strong>📍 Address:</strong> 123 Coffee Street, Sakinaka</li>
+        <li><strong>📞 Phone:</strong> +91 7234845294</li>
+        <li><strong>📧 Email:</strong> contact@coffeebakescafe.com</li>
+    </ul>
+    <form action="https://formspree.io/f/mkndjlog" method="POST" style="margin-top:20px;">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required style="width:100%; padding:8px; margin:8px 0;"><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required style="width:100%; padding:8px; margin:8px 0;"><br>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" required style="width:100%; padding:8px; margin:8px 0;"></textarea><br>
+        <button type="submit" style="padding:10px 20px; background:#333; color:white; border:none; cursor:pointer;">Send</button>
+    </form>
+</section>
+
+
+<!-- Footer Section -->
+ <section id="footer">
+<footer style="background-color:#333; color:white; text-align:center; padding:20px;">
+    <p>&copy; 2025 Coffee & Bakes Cafe | All Rights Reserved</p>
+    
+    <p>
+        Follow us: 
+        <a href="https://github.com/Mohdishaque" style="color:white; margin:0 8px;">GitHub</a> | 
+        <a href="https://linktr.ee/ishaquechaudhary" style="color:white; margin:0 8px;">Linktree</a> | 
+        <a href="https://www.linkedin.com/in/mohd-ishaque-8a1b9a2a8/" style="color:white; margin:0 8px;">LinkedIn</a> |
+        <a href="mailto:mohdishaquechaudhay72@gmail.com" target="_blank" class="ml-3" style="color:white; margin:0 8px;" >Email</a> |
+        <a href="https://drive.google.com/file/d/1Yn4X1LMa8TguIUsKkn8ghZn903a-WZfD/view?usp=sharing" 
+        target="_blank" class="ml-3" style="color:white; margin:0 8px;">Download Documentation</a>
+    </p>
+</footer>
+</section>
+
+</body>
+</html>

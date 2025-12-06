@@ -1,0 +1,243 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap);
+
+*{
+  font-family:'Montserrat','sans-serif';
+}
+
+body {
+    margin: 5px;
+    background-color: #0f8992;
+    font-family: Arial, Helvetica, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: #ecf0f1; 
+}
+
+h1 {
+    color: #e67e22;  
+    text-align: center;
+}
+
+header {
+    background-color: #2c3e50; 
+    width: 100%;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;     
+}
+
+nav ul {
+    list-style: none;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ecf0f1;     
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #e67e22;    
+  text-decoration: underline;
+}
+
+/* Contact Us Section */
+#contact {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #2c3e50;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 28px;
+  color: #e67e22;
+  margin-bottom: 15px;
+}
+
+#contact p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+#contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 30px auto;
+  max-width: 500px;
+  text-align: left;
+}
+
+#contact ul li {
+  font-size: 16px;
+  margin: 10px 0;
+  padding: 10px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+#contact form {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+#contact label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  color: #2c3e50;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #e67e22;
+  box-shadow: 0 0 8px rgba(230, 126, 34, 0.5);
+  outline: none;
+}
+
+#contact button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #e67e22;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#contact button:hover {
+  background: #d35400;
+}
+
+/* Footer */
+footer {
+  background: rgba(44, 62, 80, 0.85);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 0px;
+  border-top: 3px solid #e67e22;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+footer a {
+  color: #e67e22;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Order Section */
+#order {
+  text-align: center;
+}
+
+#order h2 {
+  font-size: 28px;
+  color: #e67e22;
+  margin-bottom: 20px;
+}
+
+#order p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Category dropdown */
+#order details {
+  margin: 15px auto;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+
+#order summary {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c3e50;
+  cursor: pointer;
+}
+
+#order ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  text-align: left;
+}
+
+#order ul li {
+  padding: 8px;
+  margin: 6px 0;
+  background: rgba(255,255,255,0.25);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+}
+
+#order ul li label {
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Order Button */
+#order button {
+  margin: 20px;
+  padding: 12px 20px;
+  background: #e67e22;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#order button:hover {
+  background: #d35400;
+}
